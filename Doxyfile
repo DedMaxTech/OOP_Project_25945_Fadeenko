@@ -1,0 +1,9 @@
+PROJECT_NAME           = "Grade Journal"
+OUTPUT_DIRECTORY       = build/docs
+INPUT                  = src
+FILE_PATTERNS          = *.h *.cpp
+EXTRACT_ALL            = YES
+SOURCE_BROWSER         = YES
+HAVE_DOT               = NO
+GENERATE_LATEX         = NO
+QUIET                  = YES
